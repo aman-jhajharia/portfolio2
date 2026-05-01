@@ -2,7 +2,7 @@
 
 Personal portfolio for Aman Jhajharia, Co-founder of Dophera Softwares and B.Tech CSE student at JK Lakshmipat University. Built with the "Precision Prism" glass/mesh aesthetic.
 
-**Live:** https://aman-jhajharia.vercel.app/
+**Live:** https://portfolio2-two-inky.vercel.app/
 
 ## Stack
 
